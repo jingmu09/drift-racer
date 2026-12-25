@@ -36,8 +36,17 @@
 
   <link rel="stylesheet" type="text/css" href="style.css"/>
 
+<style>
+#rotateHint { display: none; }
+@media (orientation: portrait) {
+  #rotateHint { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 99999; height: 54px;
+    align-items: center; justify-content: center; background: rgba(0,0,0,.82); color: #ffe45c;
+    font: bold 18px "Microsoft YaHei", sans-serif; letter-spacing: 1px; pointer-events: none; }
+}
+</style>
 </head>
 <body>
+<div id="rotateHint">请把手机横过来游玩 ↻</div>
   <div id="GameDiv" cc_exact_fit_screen="true">
       <div id="Cocos3dGameContainer">
         <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="99"></canvas>
